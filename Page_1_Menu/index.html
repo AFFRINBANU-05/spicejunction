@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Spice Junction</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <header class="hero">
+    <h1>Spice Junction</h1>
+    <p>Authentic flavours for every craving</p>
+  </header>
+
+  <section class="filters">
+    <button class="filter-btn active" data-category="All">All</button>
+    <button class="filter-btn" data-category="Starters">Starters</button>
+    <button class="filter-btn" data-category="Main Course">Main Course</button>
+    <button class="filter-btn" data-category="Biryani">Biryani</button>
+    <button class="filter-btn" data-category="Desserts">Desserts</button>
+    <button class="filter-btn" data-category="Beverages">Beverages</button>
+  </section>
+
+  <section class="menu-grid" id="menuGrid"></section>
+
+  <div class="cart-bar">
+    <h3>Cart Summary</h3>
+    <p>Total Items: <span id="cartCount">0</span></p>
+    <p>Total Amount: ₹<span id="cartTotal">0</span></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
